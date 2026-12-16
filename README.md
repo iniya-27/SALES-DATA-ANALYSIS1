@@ -18,7 +18,4 @@ Analysis of a year of e-commerce sales (12 monthly CSV files, 13,000+ orders) to
 - **USB-C Cable** sells the most units, but **Wireless Earbuds** earn the most revenue
 - Orders peak between **6–9 PM**
 
-## How to run
-Open `sales_analysis.ipynb` in [Google Colab](https://colab.research.google.com) (File → Upload notebook) and click **Runtime → Run all**. The dataset is generated inside the notebook, so nothing else is needed.
 
-*The data is synthetic, created inside the notebook.*
